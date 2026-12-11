@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokédex</title>
+</head>
+<body>
+    <h1>Buscar Pokémon</h1>
+
+    <form onsubmit="buscarPokemon(); return false;">
+        <input type="text" id="nomePokemon" placeholder="Ex: pikachu" required>
+        <button type="submit">Buscar</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
